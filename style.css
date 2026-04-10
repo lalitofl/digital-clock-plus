@@ -1,0 +1,166 @@
+/* Estilo general del body */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #121212; /* Fondo oscuro */
+    color: #fff; /* Texto blanco */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+    flex-direction: column;
+    transition: background-color 0.3s ease;
+}
+
+/* Reloj Digital */
+.digital-clock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+    width: 400px;
+    border: 5px solid #333;
+}
+
+/* Estilo de los días de la semana */
+.week {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 20px;
+    font-family: 'Courier New', monospace;
+    font-size: 18px;
+    font-weight: bold;
+    color: #777;
+}
+
+.week div {
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.active {
+    color: #ff4f00; /* Resaltar el día actual con un color anaranjado brillante */
+}
+
+/* Estilo de la hora */
+.time {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Digital-7', monospace; /* Fuente estilo LED */
+    font-size: 60px; /* Tamaño grande para la hora */
+    letter-spacing: 5px; /* Espaciado entre los números */
+    color: #ff4f00; /* Color de los números */
+    text-shadow: 0 0 10px rgba(255, 79, 0, 0.7); /* Efecto de resplandor */
+}
+
+/* Estilo para los números */
+.time div {
+    margin: 0 5px;
+}
+
+/* Puntos entre la hora y los minutos */
+.dot {
+    font-size: 60px;
+    color: #ff4f00;
+    text-shadow: 0 0 10px rgba(255, 79, 0, 0.7); /* Efecto de resplandor */
+}
+
+/* Estilo para los días de la semana (hover para resaltar) */
+.week div:hover {
+    color: #fff; /* Color blanco cuando el día es seleccionado */
+    cursor: pointer;
+}
+
+.controls {
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #ff4f00;
+    color: white;
+    font-weight: bold;
+}
+
+/* Modo claro */
+.light-mode {
+    background-color: #f5f5f5;
+    color: #111;
+}
+
+.light-mode .digital-clock {
+    background-color: #fff;
+    color: #000;
+}
+
+/* CONTENEDOR DEL TEMPORIZADOR */
+.timer-container {
+    margin-top: 25px;
+    padding: 20px;
+    background: #000;
+    border: 3px solid #333;
+    border-radius: 1rem;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+.timer-container h2 {
+    margin-bottom: 10px;
+    color: #ff4f00;
+    font-family: 'Courier New', monospace;
+}
+
+.timer-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.timer-inputs input {
+    width: 70px;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+    font-size: 18px;
+}
+
+.timer-display {
+    margin: 15px 0;
+    font-size: 40px;
+    font-family: 'Digital-7', monospace;
+    color: #ff4f00;
+    text-shadow: 0 0 10px rgba(255,79,0,0.7);
+}
+
+.timer-buttons button {
+    margin: 5px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #ff4f00;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.footer {
+    margin-top: 60px;
+    color: #777;
+    font-size: 14px;
+    font-family: 'Courier New', monospace;
+    opacity: 0.7;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reloj Digital by Lalo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="digital-clock">
+        <div class="week">
+            <div class="active">SUN</div>
+            <div>MON</div>
+            <div>TUE</div>
+            <div>WED</div>
+            <div>THU</div>
+            <div>FRI</div>
+            <div>SAT</div>
+        </div>
+        <div class="time">
+            <div class="hour">12</div>
+            <div class="dot">:</div>
+            <div class="min">05</div>
+            <div class="dot">:</div>
+            <div class="sec">00</div>
+        </div>
+        <div class="date"></div>
+    </div>
+
+    <div class="controls">
+        <button id="toggleTheme">🌙/☀️</button>
+        <button id="toggleFormat">12H / 24H</button>
+    </div>
+
+    <!--bloque para el temporizador-->
+    <div class="timer-container">
+    <h2>Temporizador</h2>
+
+    <div class="timer-inputs">
+        <input type="number" id="minInput" placeholder="Min" min="0">
+        <input type="number" id="secInput" placeholder="Seg" min="0" max="59">
+    </div>
+
+    <div class="timer-display" id="timerDisplay">00:00</div>
+
+    <div class="timer-buttons">
+        <button id="startTimer">Iniciar</button>
+        <button id="pauseTimer">Pausar</button>
+        <button id="resetTimer">Reset</button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+
+    <footer class="footer">
+        © 2026 Creado por Lalo
+    </footer>
+
+</body>
+</html>
